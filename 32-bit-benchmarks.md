@@ -7,7 +7,7 @@
 ![](https://github.com/senderista/hashtable-benchmarks/blob/master/results/32bit/img/contains/successful/pct/99/0.75LF.svg)
 ![](https://github.com/senderista/hashtable-benchmarks/blob/master/results/32bit/img/contains/successful/pct/99/0.9LF.svg)
 ![](https://github.com/senderista/hashtable-benchmarks/blob/master/results/32bit/img/contains/successful/pct/99/0.95LF.svg)
-![](https://github.com/senderista/hashtable-benchmarks/blob/master/results/32bit/img/contains/successful/pct/99.9/0.99LF.svg)
+![](https://github.com/senderista/hashtable-benchmarks/blob/master/results/32bit/img/contains/successful/pct/99/0.99LF.svg)
 ![](https://github.com/senderista/hashtable-benchmarks/blob/master/results/32bit/img/contains/successful/pct/99.9/0.5LF.svg)
 ![](https://github.com/senderista/hashtable-benchmarks/blob/master/results/32bit/img/contains/successful/pct/99.9/0.75LF.svg)
 ![](https://github.com/senderista/hashtable-benchmarks/blob/master/results/32bit/img/contains/successful/pct/99.9/0.9LF.svg)
